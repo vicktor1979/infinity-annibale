@@ -1,0 +1,10 @@
+Project Infinity X 4.3 - POCO F8 Pro (annibale)
+Build: 27.12.2026
+Maintainer: Vicktor
+
+- Lawnchair alapertelmezett indito, Launcher3 megtartva
+- Poo Icons ikoncsomag
+- 6 tropusi tengerpartos hatterkep
+- KernelSU Next (legfrissebb) integralva
+- Elso inditaskor telepitheto alkalmazasok (LMC 9.6, Google Terkep stb.)
+- OTA frissites sajat repobol
