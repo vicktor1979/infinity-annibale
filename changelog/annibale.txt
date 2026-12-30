@@ -1,13 +1,13 @@
 Project Infinity X 4.3 - POCO F8 Pro (annibale)
-Build: 28.12.2026
+Build: 30.12.2026
 Maintainer: Vicktor
 
+- Hangerő 45 lépcső, alsó tartomány halkabb görbével
+- Háttérkép választó javítva: Trópusi kategória 6 képpel
+- First-boot appok nélkül
+- Stock (prebuilt) kernel
 - Magyar fordítások: Infinity Suite és Beállítások (1763 string)
 - Ujjlenyomat (UDFPS) testreszabás engedélyezve
 - USB/MTP név: POCO F8 Pro
-- Háttérképek a választóban elérhetők
-- Changelog saját repóból
-- KernelSU integráció és manager eltávolítva (root manuálisan patch-elhető)
-- Chrome Remote Desktop eltávolítva a first-boot appok közül
 - Lawnchair alapértelmezett indító, Poo Icons ikoncsomag
 - OTA frissítés saját repóból

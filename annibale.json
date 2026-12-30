@@ -1,11 +1,12 @@
 {
   "response": [
     {
-      "filename": "Project_Infinity-X-4.3-annibale-28.12.2026-GAPPS-UNOFFICIAL.zip",
-      "download": "https://downloads.sourceforge.net/project/infinity-annibale/Project_Infinity-X-4.3-annibale-28.12.2026-GAPPS-UNOFFICIAL.zip",
-      "timestamp": 1798485600,
-      "md5": "6e6638e214c2976d44ccc621a40d887a",
-      "size": 6668655543,
+      "filename": "Project_Infinity-X-4.3-annibale-30.12.2026-GAPPS-UNOFFICIAL.zip",
+      "download": "https://downloads.sourceforge.net/project/infinity-annibale/Project_Infinity-X-4.3-annibale-30.12.2026-GAPPS-UNOFFICIAL.zip",
+      "timestamp": 1798637400,
+      "md5": "ee915a733245dd9fcfb63476b7580206",
+      "sha256": "589fee508361ec14d676c0f061d005df36f253b98c9f98059fe2ef89924f12ba",
+      "size": 5120493826,
       "version": "4.3"
     }
   ]
